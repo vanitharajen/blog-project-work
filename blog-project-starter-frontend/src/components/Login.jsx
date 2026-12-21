@@ -15,7 +15,7 @@ const[err,setErr]=useState("")
             }
             
           })
-    }, []);
+    }, [navigate]);
 
     const handleLogin = (e) => {
         e.preventDefault();
